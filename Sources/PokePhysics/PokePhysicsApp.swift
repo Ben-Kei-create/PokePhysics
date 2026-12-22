@@ -8,7 +8,7 @@ struct PokePhysicsApp: App {
     @State private var showSplash = true
 
     init() {
-        MobileAds.shared.start()
+        GADMobileAds.sharedInstance().start()
     }
 
     var body: some Scene {

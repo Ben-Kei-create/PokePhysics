@@ -10,7 +10,7 @@ struct LaTeXView: UIViewRepresentable {
     func makeUIView(context: Context) -> MTMathUILabel {
         let label = MTMathUILabel()
         label.textAlignment = .center
-        label.labelMode = .text
+        label.mode = .text
         return label
     }
 
