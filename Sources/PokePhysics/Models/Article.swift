@@ -52,7 +52,7 @@ struct Article: Identifiable, Codable, Hashable {
             .replacingOccurrences(of: #"\[\[.*?\]\]"#, with: "", options: .regularExpression)
             .replacingOccurrences(of: #"#{1,3} "#, with: "", options: .regularExpression)
             .replacingOccurrences(of: #"\*\*|__|\*|_"#, with: "", options: .regularExpression)
-            .replacingOccurrences(of: #":::.*?:::"#, with: "", options: [.regularExpression, .dotMatchesLineSeparators])
+            .replacingOccurrences(of: #":::[\s\S]*?:::"#, with: "", options: .regularExpression)
             .trimmingCharacters(in: .whitespacesAndNewlines)
         let first = cleaned.components(separatedBy: "\n").first(where: { !$0.isEmpty }) ?? ""
         return String(first.prefix(100))
