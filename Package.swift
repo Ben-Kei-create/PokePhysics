@@ -4,7 +4,7 @@ import PackageDescription
 let package = Package(
     name: "PokePhysics",
     platforms: [
-        .iOS(.v16_1)
+        .iOS(.v16)
     ],
     products: [
         .library(name: "PokePhysics", targets: ["PokePhysics"])
