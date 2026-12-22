@@ -29,7 +29,7 @@ struct PokePhysicsApp: App {
                             }
                         }
                 }
-                .modifier(RoundedFontDesignModifier())
+                .fontDesign(.rounded)
                 .environmentObject(router)
                 .environmentObject(bookmarkStore)
 
